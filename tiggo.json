@@ -1,9 +1,9 @@
 {
- "code": 7,
- "name": "1.3.0",
- "sha256": "ebf6ebc84af1ea4e632d91f39725f1835902c202edb74defb9cbdbf07921b0c6",
- "size": 1268250,
- "en": "French added, follows the device language",
- "ar": "إضافة الفرنسية واتباع لغة الجهاز",
- "fr": "Français ajouté, suit la langue de l'appareil"
+ "code": 8,
+ "name": "1.3.1",
+ "sha256": "2022ff5cd7c94e04c87ed42950ab22ff361049bfe3c498a46ba9847b724a9251",
+ "size": 1268266,
+ "en": "Fixes the app list on newer Android",
+ "ar": "إصلاح قائمة التطبيقات على Android الحديث",
+ "fr": "Corrige la liste des applis sur Android récent"
 }
