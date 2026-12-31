@@ -1,8 +1,9 @@
 {
- "code": 6,
- "name": "1.2.0",
- "sha256": "75672fb4fb88c6ff290f3fae2cec62e3e856ebd162ee7f750c081708f54b95f0",
- "size": 1266846,
- "en": "Updates from inside the app",
- "ar": "تحديث من داخل التطبيق"
+ "code": 7,
+ "name": "1.3.0",
+ "sha256": "ebf6ebc84af1ea4e632d91f39725f1835902c202edb74defb9cbdbf07921b0c6",
+ "size": 1268250,
+ "en": "French added, follows the device language",
+ "ar": "إضافة الفرنسية واتباع لغة الجهاز",
+ "fr": "Français ajouté, suit la langue de l'appareil"
 }
